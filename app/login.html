@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar · TaskFlow</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="estilos.css">
+  <script type="module" src="js/login.js"></script>
+</head>
+<body class="pantalla-login">
+  <main class="caja caja-login">
+    <h1>TaskFlow</h1>
+    <p class="nota">Entra con tu usuario para ver tus tareas.</p>
+
+    <form id="form-login" novalidate>
+      <label for="login-usuario">Usuario</label>
+      <input id="login-usuario" name="usuario" type="text" autocomplete="username" aria-describedby="error-usuario">
+      <p id="error-usuario" class="error"></p>
+
+      <label for="login-clave">Contraseña</label>
+      <input id="login-clave" name="clave" type="password" autocomplete="current-password" aria-describedby="error-clave">
+      <p id="error-clave" class="error"></p>
+
+      <p id="login-error" class="error" role="alert"></p>
+      <button type="submit" id="btn-entrar" class="btn btn-principal">Entrar</button>
+    </form>
+
+    <p class="nota pie">Usuario de prueba: <b>admin</b> / <b>TaskFlow2026</b></p>
+  </main>
+</body>
+</html>
