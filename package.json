@@ -1,0 +1,20 @@
+{
+  "name": "taskflow-proyecto-final",
+  "version": "1.0.0",
+  "description": "Gestor de tareas con inicio de sesion y pruebas automatizadas con Selenium WebDriver",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node app/server.js",
+    "test": "node --test",
+    "test:e2e": "mocha",
+    "test:demo": "PASO_MS=700 PAUSA_MS=2000 mocha --timeout 120000"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3",
+    "mochawesome": "^8.1.1",
+    "selenium-webdriver": "^4.46.0"
+  }
+}
