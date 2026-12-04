@@ -1,0 +1,14 @@
+{
+  "spec": "tests/specs/*.spec.js",
+  "require": "tests/soporte/ganchos.js",
+  "timeout": 30000,
+  "reporter": "mochawesome",
+  "reporter-option": [
+    "reportDir=reports",
+    "reportFilename=reporte-pruebas",
+    "reportTitle=TaskFlow - Pruebas E2E",
+    "reportPageTitle=Reporte de pruebas TaskFlow",
+    "inline=true",
+    "json=false"
+  ]
+}
