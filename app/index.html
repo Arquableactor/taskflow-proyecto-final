@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow</title>
+  <link rel="icon" href="data:,">
+  <script>if (!sessionStorage.getItem('taskflow:sesion')) location.replace('login.html');</script>
+  <link rel="stylesheet" href="estilos.css">
+  <script type="module" src="js/tablero.js"></script>
+</head>
+<body>
+  <header class="barra">
+    <h1>TaskFlow</h1>
+    <div class="barra-sesion">
+      <span>Usuario: <b id="usuario"></b></span>
+      <button type="button" id="btn-salir" class="btn btn-claro">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <p id="alerta" class="alerta" role="alert" hidden></p>
+
+    <section class="cifras" aria-label="Resumen de tareas">
+      <p class="cifra"><span id="total">0</span> Total</p>
+      <p class="cifra"><span id="pendientes">0</span> Pendientes</p>
+      <p class="cifra"><span id="completadas">0</span> Completadas</p>
+      <div class="avance">
+        <label for="avance-barra">Avance <span id="avance-texto">0%</span></label>
+        <progress id="avance-barra" max="100" value="0"></progress>
+      </div>
+    </section>
+
+    <section class="caja">
+      <h2 id="form-titulo">Nueva tarea</h2>
+      <form id="form-tarea" novalidate>
+        <label for="tarea-titulo">Título</label>
+        <input id="tarea-titulo" name="titulo" type="text" autocomplete="off" aria-describedby="error-titulo">
+        <p id="error-titulo" class="error"></p>
+
+        <label for="tarea-descripcion">Descripción <span class="nota">(opcional)</span></label>
+        <textarea id="tarea-descripcion" name="descripcion" rows="3" aria-describedby="error-descripcion"></textarea>
+        <p id="error-descripcion" class="error"></p>
+
+        <div class="fila">
+          <div>
+            <label for="tarea-fecha">Fecha <span class="nota">(opcional)</span></label>
+            <input id="tarea-fecha" name="fecha" type="date" aria-describedby="error-fecha">
+            <p id="error-fecha" class="error"></p>
+          </div>
+          <div>
+            <label for="tarea-prioridad">Prioridad</label>
+            <select id="tarea-prioridad" name="prioridad">
+              <option value="alta">Alta</option>
+              <option value="media" selected>Media</option>
+              <option value="baja">Baja</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="acciones">
+          <button type="submit" id="btn-guardar" class="btn btn-principal">Agregar tarea</button>
+          <button type="button" id="btn-cancelar" class="btn" hidden>Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="caja">
+      <div class="caja-cabecera">
+        <h2>Mis tareas</h2>
+        <div class="filtros" role="group" aria-label="Filtrar por estado">
+          <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-filtro="pendientes" aria-pressed="false">Pendientes</button>
+          <button type="button" data-filtro="completadas" aria-pressed="false">Completadas</button>
+        </div>
+      </div>
+      <input id="buscar" type="search" placeholder="Buscar por título o descripción" aria-label="Buscar tareas" autocomplete="off">
+      <ul id="lista" class="lista"></ul>
+    </section>
+
+    <section class="caja">
+      <h2>Respaldo</h2>
+      <p class="nota">Descarga tus tareas en un archivo JSON o cárgalas desde uno.</p>
+      <div class="acciones">
+        <button type="button" id="btn-exportar" class="btn">Exportar JSON</button>
+        <button type="button" id="btn-importar" class="btn">Importar JSON</button>
+        <input type="file" id="archivo" accept=".json,application/json" hidden>
+      </div>
+      <p id="msg-respaldo" class="nota" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>
