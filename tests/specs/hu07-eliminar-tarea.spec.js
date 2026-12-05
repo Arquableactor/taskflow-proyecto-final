@@ -6,7 +6,7 @@ import { PaginaTablero } from '../paginas/PaginaTablero.js';
 const INSCRIPCION = 'Pagar la inscripción';
 const ASESOR = 'Llamar al asesor';
 
-describe('HU-07 Eliminar tarea (PF-?)', () => {
+describe('HU-07 Eliminar tarea (PF-7)', () => {
   let tablero;
 
   beforeEach(async () => {

@@ -33,14 +33,14 @@ El botón "Cancelar" de la edición (RF-08) no tiene un caso E2E: los tres casos
 
 | Historia | Feliz | Negativa | Límites | Requerimientos | Resultado |
 |---|---|---|---|---|---|
-| HU-01 Iniciar sesión | CP-01 | CP-02 | CP-03 | RF-01, RNF-06 | 3/3 |
-| HU-02 Cerrar sesión | CP-04 | CP-05 | CP-06 | RF-02, RF-03, RNF-01 | 3/3 |
-| HU-03 Crear tarea | CP-07 | CP-08 | CP-09 | RF-04, RNF-02, RNF-05 | 3/3 |
-| HU-04 Listar y filtrar por estado | CP-10 | CP-11 | CP-12 | RF-05, RF-06, RNF-06 | 3/3 |
-| HU-05 Buscar por texto | CP-13 | CP-14 | CP-15 | RF-07, RNF-01 | 3/3 |
-| HU-06 Editar tarea | CP-16 | CP-17 | CP-18 | RF-08, RNF-05 | 3/3 |
-| HU-07 Eliminar tarea | CP-19 | CP-20 | CP-21 | RF-09 | 3/3 |
-| HU-08 Priorizar tareas | CP-22 | CP-23 | CP-24 | RF-10, RNF-04 | 3/3 |
-| HU-09 Ver avance y contadores | CP-25 | CP-26 | CP-27 | RF-11 | 3/3 |
-| HU-10 Exportar e importar tareas | CP-28 | CP-29 | CP-30 | RF-12, RF-13, RNF-02, RNF-03 | 3/3 |
+| HU-01 Iniciar sesión (PF-1) | CP-01 | CP-02 | CP-03 | RF-01, RNF-06 | 3/3 |
+| HU-02 Cerrar sesión (PF-2) | CP-04 | CP-05 | CP-06 | RF-02, RF-03, RNF-01 | 3/3 |
+| HU-03 Crear tarea (PF-3) | CP-07 | CP-08 | CP-09 | RF-04, RNF-02, RNF-05 | 3/3 |
+| HU-04 Listar y filtrar por estado (PF-4) | CP-10 | CP-11 | CP-12 | RF-05, RF-06, RNF-06 | 3/3 |
+| HU-05 Buscar por texto (PF-5) | CP-13 | CP-14 | CP-15 | RF-07, RNF-01 | 3/3 |
+| HU-06 Editar tarea (PF-6) | CP-16 | CP-17 | CP-18 | RF-08, RNF-05 | 3/3 |
+| HU-07 Eliminar tarea (PF-7) | CP-19 | CP-20 | CP-21 | RF-09 | 3/3 |
+| HU-08 Priorizar tareas (PF-8) | CP-22 | CP-23 | CP-24 | RF-10, RNF-04 | 3/3 |
+| HU-09 Ver avance y contadores (PF-9) | CP-25 | CP-26 | CP-27 | RF-11 | 3/3 |
+| HU-10 Exportar e importar tareas (PF-10) | CP-28 | CP-29 | CP-30 | RF-12, RF-13, RNF-02, RNF-03 | 3/3 |
 | Total | | | | 13 RF y 7 RNF | 30/30 |

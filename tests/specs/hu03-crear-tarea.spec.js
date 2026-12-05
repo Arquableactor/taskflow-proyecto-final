@@ -3,7 +3,7 @@ import { driver } from '../soporte/ganchos.js';
 import { PaginaLogin } from '../paginas/PaginaLogin.js';
 import { PaginaTablero } from '../paginas/PaginaTablero.js';
 
-describe('HU-03 Crear tarea (PF-?)', () => {
+describe('HU-03 Crear tarea (PF-3)', () => {
   let tablero;
 
   beforeEach(async () => {

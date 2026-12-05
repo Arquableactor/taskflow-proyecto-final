@@ -2,7 +2,7 @@
 
 TaskFlow es una aplicación web para manejar tareas con inicio de sesión. Está hecha con HTML, CSS y JavaScript, sin frameworks. Las tareas se guardan en `localStorage` y la sesión en `sessionStorage`. La sirve un servidor pequeño en Node (`app/server.js`) que solo usa módulos que ya trae Node.
 
-Documentos relacionados: [historias de usuario](historias-de-usuario.md), [casos de prueba](casos-de-prueba.md) y [matriz de trazabilidad](matriz-trazabilidad.md).
+Documentos relacionados: [historias de usuario en Jira](https://arquableactor.atlassian.net/jira/software/projects/PF/boards/3), [casos de prueba](casos-de-prueba.md) y [matriz de trazabilidad](matriz-trazabilidad.md).
 
 ## 1. Requerimientos
 

@@ -5,7 +5,7 @@ import { ESPERA } from '../soporte/ajustes.js';
 import { ADMIN, PaginaLogin } from '../paginas/PaginaLogin.js';
 import { PaginaTablero } from '../paginas/PaginaTablero.js';
 
-describe('HU-01 Iniciar sesión (PF-?)', () => {
+describe('HU-01 Iniciar sesión (PF-1)', () => {
   let login;
 
   beforeEach(async () => {

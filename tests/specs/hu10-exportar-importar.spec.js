@@ -8,7 +8,7 @@ import { PaginaTablero } from '../paginas/PaginaTablero.js';
 const EXPOSICION = 'Preparar la exposición';
 const APUNTES = 'Imprimir los apuntes';
 
-describe('HU-10 Exportar e importar tareas (PF-?)', () => {
+describe('HU-10 Exportar e importar tareas (PF-10)', () => {
   let tablero;
 
   beforeEach(async () => {

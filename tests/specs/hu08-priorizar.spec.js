@@ -3,7 +3,7 @@ import { driver } from '../soporte/ganchos.js';
 import { PaginaLogin } from '../paginas/PaginaLogin.js';
 import { PaginaTablero } from '../paginas/PaginaTablero.js';
 
-describe('HU-08 Priorizar tareas (PF-?)', () => {
+describe('HU-08 Priorizar tareas (PF-8)', () => {
   let tablero;
 
   beforeEach(async () => {

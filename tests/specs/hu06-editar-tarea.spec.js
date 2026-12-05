@@ -5,7 +5,7 @@ import { PaginaTablero } from '../paginas/PaginaTablero.js';
 
 const ORIGINAL = 'Revisar correo';
 
-describe('HU-06 Editar tarea (PF-?)', () => {
+describe('HU-06 Editar tarea (PF-6)', () => {
   let tablero;
 
   beforeEach(async () => {

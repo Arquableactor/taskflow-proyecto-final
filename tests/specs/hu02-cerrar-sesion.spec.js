@@ -5,7 +5,7 @@ import { ESPERA } from '../soporte/ajustes.js';
 import { PaginaLogin } from '../paginas/PaginaLogin.js';
 import { PaginaTablero } from '../paginas/PaginaTablero.js';
 
-describe('HU-02 Cerrar sesión (PF-?)', () => {
+describe('HU-02 Cerrar sesión (PF-2)', () => {
   let login;
   let tablero;
 

@@ -3,7 +3,7 @@ import { driver } from '../soporte/ganchos.js';
 import { PaginaLogin } from '../paginas/PaginaLogin.js';
 import { PaginaTablero } from '../paginas/PaginaTablero.js';
 
-describe('HU-09 Ver avance y contadores (PF-?)', () => {
+describe('HU-09 Ver avance y contadores (PF-9)', () => {
   let tablero;
 
   beforeEach(async () => {

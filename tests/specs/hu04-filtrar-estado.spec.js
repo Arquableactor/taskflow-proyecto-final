@@ -7,7 +7,7 @@ const LEER = 'Leer el capítulo 3';
 const PRACTICA = 'Resolver la práctica 2';
 const CORREO = 'Enviar correo al profesor';
 
-describe('HU-04 Listar y filtrar por estado (PF-?)', () => {
+describe('HU-04 Listar y filtrar por estado (PF-4)', () => {
   let tablero;
 
   beforeEach(async () => {

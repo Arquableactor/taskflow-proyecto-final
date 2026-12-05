@@ -7,7 +7,7 @@ const INFORME = 'Preparar informe de laboratorio';
 const MATERIALES = 'Comprar materiales';
 const PARCIAL = 'Estudiar para el parcial';
 
-describe('HU-05 Buscar por texto (PF-?)', () => {
+describe('HU-05 Buscar por texto (PF-5)', () => {
   let tablero;
 
   beforeEach(async () => {

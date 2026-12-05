@@ -6,43 +6,43 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 
 | Caso | Historia | Tipo | Estado |
 |---|---|---|---|
-| [CP-01](#cp-01) | HU-01 Iniciar sesión | Camino feliz | Aprobado |
-| [CP-02](#cp-02) | HU-01 Iniciar sesión | Negativa | Aprobado |
-| [CP-03](#cp-03) | HU-01 Iniciar sesión | Límites | Aprobado |
-| [CP-04](#cp-04) | HU-02 Cerrar sesión | Camino feliz | Aprobado |
-| [CP-05](#cp-05) | HU-02 Cerrar sesión | Negativa | Aprobado |
-| [CP-06](#cp-06) | HU-02 Cerrar sesión | Límites | Aprobado |
-| [CP-07](#cp-07) | HU-03 Crear tarea | Camino feliz | Aprobado |
-| [CP-08](#cp-08) | HU-03 Crear tarea | Negativa | Aprobado |
-| [CP-09](#cp-09) | HU-03 Crear tarea | Límites | Aprobado |
-| [CP-10](#cp-10) | HU-04 Listar y filtrar por estado | Camino feliz | Aprobado |
-| [CP-11](#cp-11) | HU-04 Listar y filtrar por estado | Negativa | Aprobado |
-| [CP-12](#cp-12) | HU-04 Listar y filtrar por estado | Límites | Aprobado |
-| [CP-13](#cp-13) | HU-05 Buscar por texto | Camino feliz | Aprobado |
-| [CP-14](#cp-14) | HU-05 Buscar por texto | Negativa | Aprobado |
-| [CP-15](#cp-15) | HU-05 Buscar por texto | Límites | Aprobado |
-| [CP-16](#cp-16) | HU-06 Editar tarea | Camino feliz | Aprobado |
-| [CP-17](#cp-17) | HU-06 Editar tarea | Negativa | Aprobado |
-| [CP-18](#cp-18) | HU-06 Editar tarea | Límites | Aprobado |
-| [CP-19](#cp-19) | HU-07 Eliminar tarea | Camino feliz | Aprobado |
-| [CP-20](#cp-20) | HU-07 Eliminar tarea | Negativa | Aprobado |
-| [CP-21](#cp-21) | HU-07 Eliminar tarea | Límites | Aprobado |
-| [CP-22](#cp-22) | HU-08 Priorizar tareas | Camino feliz | Aprobado |
-| [CP-23](#cp-23) | HU-08 Priorizar tareas | Negativa | Aprobado |
-| [CP-24](#cp-24) | HU-08 Priorizar tareas | Límites | Aprobado |
-| [CP-25](#cp-25) | HU-09 Ver avance y contadores | Camino feliz | Aprobado |
-| [CP-26](#cp-26) | HU-09 Ver avance y contadores | Negativa | Aprobado |
-| [CP-27](#cp-27) | HU-09 Ver avance y contadores | Límites | Aprobado |
-| [CP-28](#cp-28) | HU-10 Exportar e importar tareas | Camino feliz | Aprobado |
-| [CP-29](#cp-29) | HU-10 Exportar e importar tareas | Negativa | Aprobado |
-| [CP-30](#cp-30) | HU-10 Exportar e importar tareas | Límites | Aprobado |
+| [CP-01](#cp-01) | HU-01 Iniciar sesión (PF-1) | Camino feliz | Aprobado |
+| [CP-02](#cp-02) | HU-01 Iniciar sesión (PF-1) | Negativa | Aprobado |
+| [CP-03](#cp-03) | HU-01 Iniciar sesión (PF-1) | Límites | Aprobado |
+| [CP-04](#cp-04) | HU-02 Cerrar sesión (PF-2) | Camino feliz | Aprobado |
+| [CP-05](#cp-05) | HU-02 Cerrar sesión (PF-2) | Negativa | Aprobado |
+| [CP-06](#cp-06) | HU-02 Cerrar sesión (PF-2) | Límites | Aprobado |
+| [CP-07](#cp-07) | HU-03 Crear tarea (PF-3) | Camino feliz | Aprobado |
+| [CP-08](#cp-08) | HU-03 Crear tarea (PF-3) | Negativa | Aprobado |
+| [CP-09](#cp-09) | HU-03 Crear tarea (PF-3) | Límites | Aprobado |
+| [CP-10](#cp-10) | HU-04 Listar y filtrar por estado (PF-4) | Camino feliz | Aprobado |
+| [CP-11](#cp-11) | HU-04 Listar y filtrar por estado (PF-4) | Negativa | Aprobado |
+| [CP-12](#cp-12) | HU-04 Listar y filtrar por estado (PF-4) | Límites | Aprobado |
+| [CP-13](#cp-13) | HU-05 Buscar por texto (PF-5) | Camino feliz | Aprobado |
+| [CP-14](#cp-14) | HU-05 Buscar por texto (PF-5) | Negativa | Aprobado |
+| [CP-15](#cp-15) | HU-05 Buscar por texto (PF-5) | Límites | Aprobado |
+| [CP-16](#cp-16) | HU-06 Editar tarea (PF-6) | Camino feliz | Aprobado |
+| [CP-17](#cp-17) | HU-06 Editar tarea (PF-6) | Negativa | Aprobado |
+| [CP-18](#cp-18) | HU-06 Editar tarea (PF-6) | Límites | Aprobado |
+| [CP-19](#cp-19) | HU-07 Eliminar tarea (PF-7) | Camino feliz | Aprobado |
+| [CP-20](#cp-20) | HU-07 Eliminar tarea (PF-7) | Negativa | Aprobado |
+| [CP-21](#cp-21) | HU-07 Eliminar tarea (PF-7) | Límites | Aprobado |
+| [CP-22](#cp-22) | HU-08 Priorizar tareas (PF-8) | Camino feliz | Aprobado |
+| [CP-23](#cp-23) | HU-08 Priorizar tareas (PF-8) | Negativa | Aprobado |
+| [CP-24](#cp-24) | HU-08 Priorizar tareas (PF-8) | Límites | Aprobado |
+| [CP-25](#cp-25) | HU-09 Ver avance y contadores (PF-9) | Camino feliz | Aprobado |
+| [CP-26](#cp-26) | HU-09 Ver avance y contadores (PF-9) | Negativa | Aprobado |
+| [CP-27](#cp-27) | HU-09 Ver avance y contadores (PF-9) | Límites | Aprobado |
+| [CP-28](#cp-28) | HU-10 Exportar e importar tareas (PF-10) | Camino feliz | Aprobado |
+| [CP-29](#cp-29) | HU-10 Exportar e importar tareas (PF-10) | Negativa | Aprobado |
+| [CP-30](#cp-30) | HU-10 Exportar e importar tareas (PF-10) | Límites | Aprobado |
 
 ## CP-01
 
 | Campo | Valor |
 |---|---|
 | Id | CP-01 |
-| Historia | HU-01 Iniciar sesión |
+| Historia | HU-01 Iniciar sesión (PF-1) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu01-iniciar-sesion.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; `login.html` abierta |
@@ -58,7 +58,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-02 |
-| Historia | HU-01 Iniciar sesión |
+| Historia | HU-01 Iniciar sesión (PF-1) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu01-iniciar-sesion.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; `login.html` abierta |
@@ -74,7 +74,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-03 |
-| Historia | HU-01 Iniciar sesión |
+| Historia | HU-01 Iniciar sesión (PF-1) |
 | Tipo | Límites |
 | Script | `tests/specs/hu01-iniciar-sesion.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; `login.html` abierta |
@@ -90,7 +90,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-04 |
-| Historia | HU-02 Cerrar sesión |
+| Historia | HU-02 Cerrar sesión (PF-2) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu02-cerrar-sesion.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -106,7 +106,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-05 |
-| Historia | HU-02 Cerrar sesión |
+| Historia | HU-02 Cerrar sesión (PF-2) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu02-cerrar-sesion.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -122,7 +122,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-06 |
-| Historia | HU-02 Cerrar sesión |
+| Historia | HU-02 Cerrar sesión (PF-2) |
 | Tipo | Límites |
 | Script | `tests/specs/hu02-cerrar-sesion.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -138,7 +138,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-07 |
-| Historia | HU-03 Crear tarea |
+| Historia | HU-03 Crear tarea (PF-3) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu03-crear-tarea.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -154,7 +154,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-08 |
-| Historia | HU-03 Crear tarea |
+| Historia | HU-03 Crear tarea (PF-3) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu03-crear-tarea.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -170,7 +170,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-09 |
-| Historia | HU-03 Crear tarea |
+| Historia | HU-03 Crear tarea (PF-3) |
 | Tipo | Límites |
 | Script | `tests/specs/hu03-crear-tarea.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -186,7 +186,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-10 |
-| Historia | HU-04 Listar y filtrar por estado |
+| Historia | HU-04 Listar y filtrar por estado (PF-4) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu04-filtrar-estado.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; tareas creadas: "Leer el capítulo 3", "Resolver la práctica 2", "Enviar correo al profesor" |
@@ -202,7 +202,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-11 |
-| Historia | HU-04 Listar y filtrar por estado |
+| Historia | HU-04 Listar y filtrar por estado (PF-4) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu04-filtrar-estado.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; las mismas tres tareas, ninguna completada |
@@ -218,7 +218,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-12 |
-| Historia | HU-04 Listar y filtrar por estado |
+| Historia | HU-04 Listar y filtrar por estado (PF-4) |
 | Tipo | Límites |
 | Script | `tests/specs/hu04-filtrar-estado.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; las mismas tres tareas |
@@ -234,7 +234,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-13 |
-| Historia | HU-05 Buscar por texto |
+| Historia | HU-05 Buscar por texto (PF-5) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu05-buscar-texto.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; tareas creadas: "Preparar informe de laboratorio", "Comprar materiales", "Estudiar para el parcial" |
@@ -250,7 +250,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-14 |
-| Historia | HU-05 Buscar por texto |
+| Historia | HU-05 Buscar por texto (PF-5) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu05-buscar-texto.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; las mismas tres tareas |
@@ -266,7 +266,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-15 |
-| Historia | HU-05 Buscar por texto |
+| Historia | HU-05 Buscar por texto (PF-5) |
 | Tipo | Límites |
 | Script | `tests/specs/hu05-buscar-texto.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; las mismas tres tareas |
@@ -282,7 +282,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-16 |
-| Historia | HU-06 Editar tarea |
+| Historia | HU-06 Editar tarea (PF-6) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu06-editar-tarea.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; tarea "Revisar correo" (fecha 01/12/2026, prioridad media) creada y en edición |
@@ -298,7 +298,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-17 |
-| Historia | HU-06 Editar tarea |
+| Historia | HU-06 Editar tarea (PF-6) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu06-editar-tarea.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; tarea "Revisar correo" en edición |
@@ -314,7 +314,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-18 |
-| Historia | HU-06 Editar tarea |
+| Historia | HU-06 Editar tarea (PF-6) |
 | Tipo | Límites |
 | Script | `tests/specs/hu06-editar-tarea.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; tarea "Revisar correo" en edición |
@@ -330,7 +330,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-19 |
-| Historia | HU-07 Eliminar tarea |
+| Historia | HU-07 Eliminar tarea (PF-7) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu07-eliminar-tarea.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; tareas "Pagar la inscripción" y "Llamar al asesor" |
@@ -346,7 +346,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-20 |
-| Historia | HU-07 Eliminar tarea |
+| Historia | HU-07 Eliminar tarea (PF-7) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu07-eliminar-tarea.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; las mismas dos tareas |
@@ -362,7 +362,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-21 |
-| Historia | HU-07 Eliminar tarea |
+| Historia | HU-07 Eliminar tarea (PF-7) |
 | Tipo | Límites |
 | Script | `tests/specs/hu07-eliminar-tarea.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; las mismas dos tareas |
@@ -378,7 +378,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-22 |
-| Historia | HU-08 Priorizar tareas |
+| Historia | HU-08 Priorizar tareas (PF-8) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu08-priorizar.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -394,7 +394,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-23 |
-| Historia | HU-08 Priorizar tareas |
+| Historia | HU-08 Priorizar tareas (PF-8) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu08-priorizar.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -410,7 +410,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-24 |
-| Historia | HU-08 Priorizar tareas |
+| Historia | HU-08 Priorizar tareas (PF-8) |
 | Tipo | Límites |
 | Script | `tests/specs/hu08-priorizar.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -426,7 +426,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-25 |
-| Historia | HU-09 Ver avance y contadores |
+| Historia | HU-09 Ver avance y contadores (PF-9) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu09-avance-contadores.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -442,7 +442,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-26 |
-| Historia | HU-09 Ver avance y contadores |
+| Historia | HU-09 Ver avance y contadores (PF-9) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu09-avance-contadores.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -458,7 +458,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-27 |
-| Historia | HU-09 Ver avance y contadores |
+| Historia | HU-09 Ver avance y contadores (PF-9) |
 | Tipo | Límites |
 | Script | `tests/specs/hu09-avance-contadores.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -474,7 +474,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-28 |
-| Historia | HU-10 Exportar e importar tareas |
+| Historia | HU-10 Exportar e importar tareas (PF-10) |
 | Tipo | Camino feliz |
 | Script | `tests/specs/hu10-exportar-importar.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; Chrome descarga en la carpeta temporal de la ejecución |
@@ -490,7 +490,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-29 |
-| Historia | HU-10 Exportar e importar tareas |
+| Historia | HU-10 Exportar e importar tareas (PF-10) |
 | Tipo | Negativa |
 | Script | `tests/specs/hu10-exportar-importar.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin` |
@@ -506,7 +506,7 @@ Las fechas van como dd/mm/aaaa porque así las escribe Selenium en el campo de f
 | Campo | Valor |
 |---|---|
 | Id | CP-30 |
-| Historia | HU-10 Exportar e importar tareas |
+| Historia | HU-10 Exportar e importar tareas (PF-10) |
 | Tipo | Límites |
 | Script | `tests/specs/hu10-exportar-importar.spec.js` |
 | Precondiciones | App corriendo en `http://localhost:3100` y Chrome recién abierto, sin datos guardados; sesión abierta como `admin`; sin tareas |
