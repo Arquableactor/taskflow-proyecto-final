@@ -1,4 +1,4 @@
-# TaskFlow
+w# TaskFlow
 
 Proyecto final de Programación III (ITLA). TaskFlow es una aplicación web para organizar tareas, con inicio de sesión, y está probada de punta a punta con Selenium WebDriver en JavaScript.
 
@@ -6,7 +6,7 @@ Proyecto final de Programación III (ITLA). TaskFlow es una aplicación web para
 
 | Entregable | Enlace |
 |---|---|
-| Tablero Scrum (Jira) | [PENDIENTE: enlace del tablero de Jira] |
+| Tablero Scrum (Jira) | https://arquableactor.atlassian.net/jira/software/projects/PF/boards/3?filter=&groupBy=none&atlOrigin=eyJpIjoiY2M4NDNlOGIyZjA2NDc0ZWE0YzViZDkwOGJlMDY2ZjkiLCJwIjoiaiJ9 |
 | Reporte de pruebas | [reports/reporte-pruebas.html](reports/reporte-pruebas.html) |
 | Plan de pruebas | [docs/plan-de-pruebas.md](docs/plan-de-pruebas.md) |
 | Casos de prueba | [docs/casos-de-prueba.md](docs/casos-de-prueba.md) |
