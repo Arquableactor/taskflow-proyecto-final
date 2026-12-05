@@ -105,7 +105,7 @@ Pruebas manuales:
 
 ## 6. Equipo de pruebas
 
-Este equipo es propuesto. El proyecto es individual y todos los roles los hace [PENDIENTE: nombre del estudiante].
+Este equipo es propuesto. El proyecto es individual y todos los roles los hace Joshua Galva (matrícula 2025-0955).
 
 | Rol | Qué hace |
 |---|---|
